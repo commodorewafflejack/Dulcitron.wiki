@@ -1,1 +1,2 @@
-Welcome to the Dulcitron wiki!
+Dulcitron
+![](https://i.imgur.com/ESHpOMV.jpg)
